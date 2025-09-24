@@ -1,0 +1,71 @@
+.backgabout{
+    background-color: rgb(27, 26, 24);
+    height: 70vh;
+    width: 100vw;
+    color: rgb(224, 213, 213);
+    display: flex;
+    justify-content: center;
+    
+
+}
+.texabout{
+    width:80vw;
+    height:70vh;
+    justify-items: center;
+}
+.pabout{
+    width:40vw;
+}
+
+.texchange{
+  /* 👉 Set this to the exact character count (including space) */
+  --n: 12; /* "Data Analyst" = 12 chars */
+
+  
+  display: inline-block;
+  white-space: nowrap;
+  overflow: hidden;
+  vertical-align: bottom;
+
+  /* caret */
+  border-right: .15em solid currentColor;
+
+
+
+  /* type → delete → repeat 
+  animation:
+    typing 2.2s steps(var(--n), end) 0.3s infinite alternate,
+    blink 0.75s step-end infinite; */
+}
+
+/* reveal width from 0ch → Nch in discrete character steps */
+@keyframes typing {
+  from { width: 0; }
+  to   { width: calc(var(--n) * 1ch); }
+}
+
+/* caret blink */
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+@media (max-width: 830px) {
+.pabout{
+  width:80vw;
+}
+.backgabout{
+  font-size: 14.8px;
+}
+.titabout{
+ 
+  height:31vh;
+}
+}
+@media (max-width: 500px) {
+.backgabout{
+  font-size: 11.8px;
+}
+.titabout{
+ 
+  height: 28vh;
+}
+}

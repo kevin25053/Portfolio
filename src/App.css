@@ -1,0 +1,38 @@
+#root {
+
+  width: 100vw;
+  left: 0;
+  right: 0;
+  
+  padding-top: 1.8rem;
+  
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+/*
+#home,#about,#projects,#contact{
+  height:100vh;
+  display:flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+#about{
+  width:100%;
+  background-color: red;
+}
+#projects{
+  background-color: blue;
+}*/

@@ -1,0 +1,69 @@
+.backg{
+    height: 100vh;
+    width: 100vw;
+    background-image: url('./src/assets/backHome.png');
+    background-size: cover;
+    display:flex;
+    justify-content: space-between; /* space out items */
+    align-items: center;
+              /* space between items */
+
+    background-position: "center";
+    background-repeat: no-repeat;
+}
+.tex{
+    margin-right: 200px;
+}
+.astro{
+    background-image: url('./src/assets/Kev.png');
+    margin-top: 200px;
+    width:500px;
+    height:900px;
+    background-size: contain;
+    /*border: 1px solid black;*/
+    background-repeat: no-repeat;
+    display: inline-block;
+    animation:bounce 2s infinite ease-in-out;
+    
+}
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-20px);
+    }
+}
+@media (max-width: 768px) {
+  .backg {
+    flex-direction: column; /* stack items vertically */
+    align-items: stretch;   /* make them full width if you want */
+    height: 90vh;
+  }
+  .astro{
+    /*background-color: yellow;*/
+    height: 500px;
+    width: 300px;
+    margin-top: 50px;
+  }
+  .tex{
+        margin:0 auto;
+        margin-bottom: 5px;
+        
+    }
+}
+@media (max-width: 500px) {
+    .backg{
+        font-size: 11.8px;
+        height: 100vw;
+    }
+    .tex{
+        margin:0 auto;
+        margin-bottom: 5px;
+        
+    }
+    .astro{
+        margin-top: 50px;
+        /*background-color: red;*/
+    }
+}
